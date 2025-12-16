@@ -1,0 +1,11 @@
+student_name,email,dept,year,course,grade
+Rahul,rahul@gmail.com,CS,1,DBMS,A
+Rahul,rahul@gmail.com,Computer Science,First,DBMS,A
+Ananya,,CS,2,OS,B
+Arjun,arjun@gmail.com,CompSci,Second,OS,B+
+Meera,meera@gmail.com,CS,3,AI,A
+Meera,meera@gmail.com,CS,3,AI,A
+Kiran,kiran@gmail,IT,4,ML,C
+Riya,riya@gmail.com,Information Tech,Final,ML,A
+Aman,aman@gmail.com,CS,2nd,DBMS,B
+Aman,aman@gmail.com,CS,2,DBMS,B

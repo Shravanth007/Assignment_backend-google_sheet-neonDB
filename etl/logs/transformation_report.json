@@ -1,0 +1,27 @@
+{
+  "original_count": 30,
+  "final_count": 24,
+  "records_removed": 6,
+  "transformations": [
+    {
+      "step": "remove_duplicates",
+      "message": "Removed 1 duplicate rows",
+      "records_affected": 1,
+      "timestamp": "2025-12-15T22:59:02.543846"
+    },
+    {
+      "step": "handle_missing",
+      "message": "Removed 3 rows with missing critical fields",
+      "records_affected": 3,
+      "timestamp": "2025-12-15T22:59:02.550319"
+    },
+    {
+      "step": "validate_email",
+      "message": "Removed 2 rows with invalid emails",
+      "records_affected": 2,
+      "timestamp": "2025-12-15T22:59:02.555993"
+    },
+    {
+      "step": "normalize_names",
+      "message": "Normalized 0 student names",
+      "records_affected": 

@@ -1,0 +1,25 @@
+student_name,email,dept,year,course,grade
+Rahul,rahul@gmail.com,CS,1,DBMS,A
+Rahul,rahul@gmail.com,CS,1,DBMS,A
+Arjun,arjun@gmail.com,CS,2,OS,B+
+Meera,meera@gmail.com,CS,3,AI,A
+Riya,riya@gmail.com,IT,final,ML,A
+Aman,aman@gmail.com,CS,2,DBMS,B
+Aman,aman@gmail.com,CS,2,DBMS,B
+Sneha,sneha@outlook.com,CSE,1,OS,A-
+Sneha,sneha@outlook.com,COMPUTER SCI,1,OS,A
+Varun,varun@gmail.com,ECE,3,CN,B+
+Neha,neha@gmail.com,CS,ii,AI,A
+Neha,neha@gmail.com,COMP SCIENCE,2,AI,A+
+Rohit,rohit@gmail.com,ME,4,CAD,C+
+Rohit,rohit@gmail.com,ME,final,CAD,C
+Pooja,pooja@gmail.com,IT,1,Python,B
+Pooja,pooja@gmail.com,INFO TECH,1,Python,B+
+Sandeep,sandeep@gmail.com,CS,3,ML,A
+Sandeep,sandeep@gmail.com,CS,3,ML,A
+Kavya,kavya@gmail.com,AI&DS,2,DL,A-
+Nikhil,nikhil@gmail.com,CSE,4,Cloud,B
+Nikhil,nikhil@gmail.com,CS ENGG,final,Cloud,B
+Aditi,aditi@gmail.com,CS,1,C,A
+Mohit,mohit@gmail.com,IT,3,DBMS,B-
+Mohit,mohit@gmail.com,IT,3,DBMS,B

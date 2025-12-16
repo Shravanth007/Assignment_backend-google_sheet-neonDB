@@ -1,0 +1,31 @@
+student_name,email,dept,year,course,grade
+Rahul,rahul@gmail.com,CS,1,DBMS,A
+Rahul,rahul@gmail.com,Computer Science,First,DBMS,A
+Ananya,,CS,2,OS,B
+Arjun,arjun@gmail.com,CompSci,Second,OS,B+
+Meera,meera@gmail.com,CS,3,AI,A
+Meera,meera@gmail.com,CS,3,AI,A
+Kiran,kiran@gmail,IT,4,ML,C
+Riya,riya@gmail.com,Information Tech,Final,ML,A
+Aman,aman@gmail.com,CS,2nd,DBMS,B
+Aman,aman@gmail.com,CS,2,DBMS,B
+Sneha,sneha@outlook.com,CSE,First,OS,A-
+Sneha,sneha@outlook.com,Computer Sci,1,OS,A
+Varun,varun@gmail.com,ECE,3,CN,B+
+Varun,,Electronics,Third,CN,B
+Neha,neha@gmail.com,CS,II,AI,A
+Neha,neha@gmail.com,Comp Science,2,AI,A+
+Rohit,rohit@gmail.com,ME,4,CAD,C+
+Rohit,rohit@gmail.com,Mechanical,Final,CAD,C
+Pooja,pooja@gmail.com,IT,1,Python,B
+Pooja,pooja@gmail.com,Info Tech,First,Python,B+
+Sandeep,sandeep@gmail.com,CS,3,ML,A
+Sandeep,sandeep@gmail.com,CS,Third,ML,A
+Kavya,kavya@gmail.com,AI&DS,2,DL,A-
+Kavya,kavya@gmail,Artificial Intel,Second,DL,B+
+Nikhil,nikhil@gmail.com,CSE,4,Cloud,B
+Nikhil,nikhil@gmail.com,CS Engg,Final,Cloud,B
+Aditi,aditi@gmail.com,CS,1,C,A
+Aditi,,Computer Science,First,C,A
+Mohit,mohit@gmail.com,IT,3,DBMS,B-
+Mohit,mohit@gmail.com,Information Tech,Third,DBMS,B

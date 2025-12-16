@@ -1,0 +1,82 @@
+[
+  {
+    "student_name": "Rahul",
+    "email": "rahul@gmail.com",
+    "dept": "CS",
+    "year": "1",
+    "course": "DBMS",
+    "grade": "A"
+  },
+  {
+    "student_name": "Rahul",
+    "email": "rahul@gmail.com",
+    "dept": "Computer Science",
+    "year": "First",
+    "course": "DBMS",
+    "grade": "A"
+  },
+  {
+    "student_name": "Ananya",
+    "email": "",
+    "dept": "CS",
+    "year": "2",
+    "course": "OS",
+    "grade": "B"
+  },
+  {
+    "student_name": "Arjun",
+    "email": "arjun@gmail.com",
+    "dept": "CompSci",
+    "year": "Second",
+    "course": "OS",
+    "grade": "B+"
+  },
+  {
+    "student_name": "Meera",
+    "email": "meera@gmail.com",
+    "dept": "CS",
+    "year": "3",
+    "course": "AI",
+    "grade": "A"
+  },
+  {
+    "student_name": "Meera",
+    "email": "meera@gmail.com",
+    "dept": "CS",
+    "year": "3",
+    "course": "AI",
+    "grade": "A"
+  },
+  {
+    "student_name": "Kiran",
+    "email": "kiran@gmail",
+    "dept": "IT",
+    "year": "4",
+    "course": "ML",
+    "grade": "C"
+  },
+  {
+    "student_name": "Riya",
+    "email": "riya@gmail.com",
+    "dept": "Information Tech",
+    "year": "Final",
+    "course": "ML",
+    "grade": "A"
+  },
+  {
+    "student_name": "Aman",
+    "email": "aman@gmail.com",
+    "dept": "CS",
+    "year": "2nd",
+    "course": "DBMS",
+    "grade": "B"
+  },
+  {
+    "student_name": "Aman",
+    "email": "aman@gmail.com",
+    "dept": "CS",
+    "year": "2",
+    "course": "DBMS",
+    "grade": "B"
+  }
+]

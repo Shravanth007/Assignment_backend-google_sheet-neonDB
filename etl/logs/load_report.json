@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-12-15T22:59:15.018318",
+  "statistics": {
+    "students_inserted": 15,
+    "courses_inserted": 10,
+    "enrollments_inserted": 15,
+    "errors": []
+  }
+}
